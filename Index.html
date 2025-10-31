@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gästeliste (Statisch)</title>
+    <!-- Lade Tailwind CSS für responsives und modernes Design -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        /* Definieren Sie eine leichte, gut lesbare Schriftart */
+        body { font-family: "Inter", sans-serif; }
+    </style>
+</head>
+<body class="bg-gray-50 text-gray-800 min-h-screen p-4 sm:p-8">
+    <div class="max-w-4xl mx-auto bg-white shadow-xl rounded-xl p-4 sm:p-8">
+        <header class="mb-8 border-b pb-4 border-gray-200">
+            <h1 class="text-3xl sm:text-4xl font-extrabold text-blue-800 text-center">Offizielle Gästeliste</h1>
+            <p class="text-gray-500 text-center mt-1">Einfaches, statisches Dokument zur Ansicht.</p>
+        </header>
+
+        <!-- Container für alle Listen -->
+        <div class="space-y-10">
+
+            <!-- Liste: Volunteers -->
+            <section class="border-l-4 border-yellow-500 pl-4">
+                <h2 class="text-2xl font-bold mb-4 text-yellow-700">1. Volunteers</h2>
+                <div class="overflow-x-auto">
+                    <table class="min-w-full divide-y divide-gray-200">
+                        <thead class="bg-gray-100">
+                            <tr>
+                                <th class="px-3 py-2 text-left text-xs font-medium text-gray-500 uppercase">Name</th>
+                                <th class="px-3 py-2 text-left text-xs font-medium text-gray-500 uppercase">Gebühr</th>
+                            </tr>
+                        </thead>
+                        <tbody class="bg-white divide-y divide-gray-100 text-sm">
+                            <tr class="hover:bg-yellow-50/50"><td class="px-3 py-2 whitespace-nowrap">Abena Fobi</td><td class="px-3 py-2 whitespace-nowrap"><span class="px-2 inline-flex text-xs leading-5 font-semibold rounded-full bg-green-100 text-green-800">Zahlt nicht</span></td></tr>
+                            <tr class="hover:bg-yellow-50/50"><td class="px-3 py-2 whitespace-nowrap">Bea Steffe...</td><td class="px-3 py-2 whitespace-nowrap"><span class="px-2 inline-flex text-xs leading-5 font-semibold rounded-full bg-green-100 text-green-800">Zahlt nicht</span></td></tr>
+                            <tr class="hover:bg-yellow-50/50"><td class="px-3 py-2 whitespace-nowrap">Benflack Wouletta</td><td class="px-3 py-2 whitespace-nowrap"><span class="px-2 inline-flex text-xs leading-5 font-semibold rounded-full bg-green-100 text-green-800">Zahlt nicht</span></td></tr>
+                            <tr class="hover:bg-yellow-50/50"><td class="px-3 py-2 whitespace-nowrap">Dexter Ekayu</td><td class="px-3 py-2 whitespace-nowrap"><span class="px-2 inline-flex text-xs leading-5 font-semibold rounded-full bg-green-100 text-green-800">Zahlt nicht</span></td></tr>
+                            <tr class="hover:bg-yellow-50/50"><td class="px-3 py-2 whitespace-nowrap">Guylaine BG</td><td class="px-3 py-2 whitespace-nowrap"><span class="px-2 inline-flex text-xs leading-5 font-semibold rounded-full bg-green-100 text-green-800">Zahlt nicht</span></td></tr>
+                            <tr class="hover:bg-yellow-50/50"><td class="px-3 py-2 whitespace-nowrap">Hella Onneweer</td><td class="px-3 py-2 whitespace-nowrap"><span class="px-2 inline-flex text-xs leading-5 font-semibold rounded-full bg-green-100 text-green-800">Zahlt nicht</span></td></tr>
+                            <tr class="hover:bg-yellow-50/50"><td class="px-3 py-2 whitespace-nowrap">Julia Vercammen</td><td class="px-3 py-2 whitespace-nowrap"><span class="px-2 inline-flex text-xs leading-5 font-semibold rounded-full bg-green-100 text-green-800">Zahlt nicht</span></td></tr>
+                            <tr class="hover:bg-yellow-50/50"><td class="px-3 py-2 whitespace-nowrap">Khemisa Kemous</td><td class="px-3 py-2 whitespace-nowrap"><span class="px-2 inline-flex text-xs leading-5 font-semibold rounded-full bg-green-100 text-green-800">Zahlt nicht</span></td></tr>
+                            <tr class="hover:bg-yellow-50/50"><td class="px-3 py-2 whitespace-nowrap">Larisa Srs</td><td class="px-3 py-2 whitespace-nowrap"><span class="px-2 inline-flex text-xs leading-5 font-semibold rounded-full bg-green-100 text-green-800">Zahlt nicht</span></td></tr>
+                            <!-- Weitere Volunteers hier... -->
+                        </tbody>
+                    </table>
+                </div>
+            </section>
+
+            <!-- Liste: Artists -->
+            <section class="border-l-4 border-purple-500 pl-4">
+                <h2 class="text-2xl font-bold mb-4 text-purple-700">2. Artists (Zahlen nicht)</h2>
+                <div class="overflow-x-auto">
+                    <table class="min-w-full divide-y divide-gray-200">
+                        <thead class="bg-gray-100">
+                            <tr>
+                                <th class="px-3 py-2 text-left text-xs font-medium text-gray-500 uppercase">Name</th>
+                                <th class="px-3 py-2 text-left text-xs font-medium text-gray-500 uppercase">Details</th>
+                            </tr>
+                        </thead>
+                        <tbody class="bg-white divide-y divide-gray-100 text-sm">
+                            <tr class="hover:bg-purple-50/50"><td class="px-3 py-2 whitespace-nowrap">An-Sofie Clijmans</td><td class="px-3 py-2 text-gray-500">Artist #1</td></tr>
+                            <tr class="hover:bg-purple-50/50"><td class="px-3 py-2 whitespace-nowrap">Brian Smidts</td><td class="px-3 py-2 text-gray-500">Artist #2</td></tr>
+                            <tr class="hover:bg-purple-50/50"><td class="px-3 py-2 whitespace-nowrap">Davor (Sprecher)</td><td class="px-3 py-2 text-gray-500">Artist #3</td></tr>
+                            <tr class="hover:bg-purple-50/50"><td class="px-3 py-2 whitespace-nowrap">Jonas Smedts</td><td class="px-3 py-2 text-gray-500">Artist #4</td></tr>
+                            <tr class="hover:bg-purple-50/50"><td class="px-3 py-2 whitespace-nowrap">Khalid</td><td class="px-3 py-2 text-gray-500">Artist #5</td></tr>
+                            <!-- Weitere Artists hier... -->
+                        </tbody>
+                    </table>
+                </div>
+            </section>
+            
+            <!-- Liste: Guests (Zahlen 20€) -->
+            <section class="border-l-4 border-red-500 pl-4">
+                <h2 class="text-2xl font-bold mb-4 text-red-700">3. Gäste (Zahlen 20€)</h2>
+                <div class="overflow-x-auto">
+                    <table class="min-w-full divide-y divide-gray-200">
+                        <thead class="bg-gray-100">
+                            <tr>
+                                <th class="px-3 py-2 text-left text-xs font-medium text-gray-500 uppercase">Name/Gruppe</th>
+                                <th class="px-3 py-2 text-left text-xs font-medium text-gray-500 uppercase">Status</th>
+                            </tr>
+                        </thead>
+                        <tbody class="bg-white divide-y divide-gray-100 text-sm">
+                            <tr class="hover:bg-red-50/50"><td class="px-3 py-2 whitespace-nowrap">Vandevelde, Sarah</td><td class="px-3 py-2 whitespace-nowrap"><span class="px-2 inline-flex text-xs leading-5 font-semibold rounded-full bg-red-100 text-red-800">Zahlt 20€</span></td></tr>
+                            <tr class="hover:bg-red-50/50"><td class="px-3 py-2 whitespace-nowrap">Mannaert, Els</td><td class="px-3 py-2 whitespace-nowrap"><span class="px-2 inline-flex text-xs leading-5 font-semibold rounded-full bg-red-100 text-red-800">Zahlt 20€</span></td></tr>
+                            <tr class="hover:bg-red-50/50"><td class="px-3 py-2 whitespace-nowrap">Verdiesen, Bart</td><td class="px-3 py-2 whitespace-nowrap"><span class="px-2 inline-flex text-xs leading-5 font-semibold rounded-full bg-red-100 text-red-800">Zahlt 20€</span></td></tr>
+                            <tr class="hover:bg-red-50/50"><td class="px-3 py-2 whitespace-nowrap">Groep A (4 Pax)</td><td class="px-3 py-2 whitespace-nowrap"><span class="px-2 inline-flex text-xs leading-5 font-semibold rounded-full bg-red-100 text-red-800">Zahlt 20€</span></td></tr>
+                            <tr class="hover:bg-red-50/50"><td class="px-3 py-2 whitespace-nowrap">Groep B (6 Pax)</td><td class="px-3 py-2 whitespace-nowrap"><span class="px-2 inline-flex text-xs leading-5 font-semibold rounded-full bg-red-100 text-red-800">Zahlt 20€</span></td></tr>
+                            <!-- Weitere zahlende Gäste hier... -->
+                        </tbody>
+                    </table>
+                </div>
+            </section>
+
+            <!-- Liste: Team/Promo -->
+            <section class="border-l-4 border-teal-500 pl-4">
+                <h2 class="text-2xl font-bold mb-4 text-teal-700">4. Team / Promo</h2>
+                <div class="overflow-x-auto">
+                    <table class="min-w-full divide-y divide-gray-200">
+                        <tbody class="bg-white divide-y divide-gray-100 text-sm">
+                            <tr class="hover:bg-teal-50/50"><td class="px-3 py-2 whitespace-nowrap">Team Member 71</td><td class="px-3 py-2 whitespace-nowrap"><span class="px-2 inline-flex text-xs leading-5 font-semibold rounded-full bg-green-100 text-green-800">Zahlt nicht</span></td></tr>
+                            <tr class="hover:bg-teal-50/50"><td class="px-3 py-2 whitespace-nowrap">Team Member 72</td><td class="px-3 py-2 whitespace-nowrap"><span class="px-2 inline-flex text-xs leading-5 font-semibold rounded-full bg-green-100 text-green-800">Zahlt nicht</span></td></tr>
+                            <tr class="hover:bg-teal-50/50"><td class="px-3 py-2 whitespace-nowrap">Promo 80 (Unleserlich)</td><td class="px-3 py-2 whitespace-nowrap"><span class="px-2 inline-flex text-xs leading-5 font-semibold rounded-full bg-green-100 text-green-800">Zahlt nicht</span></td></tr>
+                            <!-- Weitere Team/Promo-Einträge hier... -->
+                        </tbody>
+                    </table>
+                </div>
+            </section>
+
+        </div>
+
+        <footer class="mt-12 text-center text-xs text-gray-400">
+            Ende der Liste. Drucken oder manuell abgleichen.
+        </footer>
+    </div>
+</body>
+</html>
+
